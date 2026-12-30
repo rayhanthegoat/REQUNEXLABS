@@ -1,0 +1,6 @@
+{
+  "name": "REQUNEX Trading Simulator",
+  "description": "A gamified 3D virtual trading simulator by REQUNEXLABS featuring simulated stocks, crypto, and forex markets, XP leveling, missions, leaderboards, and an admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
